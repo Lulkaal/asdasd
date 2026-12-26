@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fábrica de Conteúdo IA — Aprenda a criar vídeos cinematográficos com inteligência artificial</title>
+  <meta
+    name="description"
+    content="Conheça o Fábrica de Conteúdo IA: um treinamento prático para aprender a criar vídeos cinematográficos com inteligência artificial, personagens, histórias, narração e cenas animadas, mesmo começando do zero."
+  />
+  <meta name="theme-color" content="#06070b" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Fábrica de Conteúdo IA — Crie vídeos cinematográficos com inteligência artificial" />
+  <meta
+    property="og:description"
+    content="Aprenda o processo completo para transformar ideias em histórias visuais, personagens, cenas animadas e narrações com inteligência artificial."
+  />
+  <meta property="og:image" content="assets/hero-poster.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fábrica de Conteúdo IA" />
+  <meta
+    name="twitter:description"
+    content="Treinamento prático para criar vídeos cinematográficos com inteligência artificial, mesmo sem experiência avançada."
+  />
+  <meta name="twitter:image" content="assets/hero-poster.jpg" />
+
+  <!-- Tipografia editorial -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Dados estruturados (sem avaliações ou provas sociais fictícias) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Fábrica de Conteúdo IA",
+      "description": "Treinamento digital prático que ensina o processo de criação de vídeos com inteligência artificial, incluindo ideias, roteiros, personagens, cenas cinematográficas, animação, narração, finalização e publicação.",
+      "inLanguage": "pt-BR",
+      "offers": {
+        "@type": "Offer",
+        "price": "37.90",
+        "priceCurrency": "BRL",
+        "category": "Online Course"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- ======================================================================
+       HEADER FIXO MINIMALISTA
+       ====================================================================== -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Fábrica de Conteúdo IA — Início">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2.5" y="4.5" width="19" height="15" rx="2" stroke="currentColor" stroke-width="1.5" />
+          <path d="M9.75 9.25L15 12L9.75 14.75V9.25Z" fill="#7467ff" />
+          <line x1="6.5" y1="4.5" x2="6.5" y2="19.5" stroke="currentColor" stroke-opacity="0.28" stroke-width="1" />
+        </svg>
+        <span class="brand-name">Fábrica de Conteúdo IA</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#metodo">O método</a>
+        <a href="#modulos">Módulos</a>
+        <a href="#bonus">Bônus</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <a class="header-cta" href="#oferta">Quero começar</a>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- ====================================================================
+         1. PRIMEIRA DOBRA — IMPACTO + VÍDEO PRINCIPAL
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="container hero-inner">
+        <div class="hero-header">
+          <p class="eyebrow">Treinamento prático</p>
+          <h1 class="hero-title" id="hero-headline">
+            Você já viu os vídeos que eu crio com inteligência artificial.
+            <span class="accent-phrase">Agora imagina aprender a fazer os seus!</span>
+          </h1>
+          <p class="hero-subtitle">
+            Aprenda a criar vídeos incríveis com inteligência artificial, personagens, histórias
+            cinematográficas, imagens animadas e narrações — mesmo que esteja começando do zero.
+          </p>
+        </div>
+
+        <!-- Palco do vídeo principal (substituir em config.js -> heroVideo.src) -->
+        <button
+          type="button"
+          class="cinema-stage"
+          id="hero-video-trigger"
+          aria-label="Assistir ao vídeo demonstrativo do Fábrica de Conteúdo IA"
+        >
+          <img
+            id="hero-video-poster"
+            class="cinema-stage__media"
+            src="assets/hero-poster.jpg"
+            alt="Cena cinematográfica em animação 3D criada no estilo do treinamento Fábrica de Conteúdo IA"
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+          />
+          <span class="cinema-stage__scrim" aria-hidden="true"></span>
+          <span class="frame-mark frame-mark--tl" aria-hidden="true"></span>
+          <span class="frame-mark frame-mark--tr" aria-hidden="true"></span>
+          <span class="frame-mark frame-mark--bl" aria-hidden="true"></span>
+          <span class="frame-mark frame-mark--br" aria-hidden="true"></span>
+
+          <span class="play-trigger" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5.5v13l11-6.5L8 5.5z" />
+            </svg>
+          </span>
+
+          <span class="cinema-stage__bar">
+            <span class="cinema-stage__label">Vídeo demonstrativo</span>
+            <span class="cinema-stage__hint">Clique para reproduzir</span>
+          </span>
+        </button>
+
+        <div class="hero-cta-block">
+          <h2 class="hero-cta-title">QUER APRENDER A CRIAR VÍDEOS ASSIM TAMBÉM?</h2>
+          <p class="hero-cta-copy">
+            Conheça o Fábrica de Conteúdo IA e descubra como transformar suas ideias em vídeos
+            com inteligência artificial.
+          </p>
+          <a class="btn-primary" href="#oferta">
+            <span>Quero aprender a criar vídeos com IA</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. SEÇÃO — VOCÊ TAMBÉM PODE CRIAR (GALERIA 9:16)
+         ==================================================================== -->
+    <section class="section section--band" id="exemplos" aria-labelledby="exemplos-title">
+      <div class="container">
+        <div class="split-intro reveal">
+          <div>
+            <p class="eyebrow">O que é possível produzir</p>
+            <h2 class="section-title" id="exemplos-title">
+              Imagine transformar uma simples ideia em um vídeo cinematográfico.
+            </h2>
+          </div>
+
+          <div class="split-intro__copy">
+            <p class="section-lead">
+              Sabe aqueles vídeos com personagens incríveis, cenários impressionantes, histórias
+              envolventes e narrações que prendem a atenção?
+            </p>
+            <p class="section-lead">
+              Você não precisa ser um animador profissional, dominar programas complicados ou
+              aparecer na frente de uma câmera para começar a criar esse tipo de conteúdo.
+            </p>
+            <p class="section-lead">
+              Com inteligência artificial e um processo organizado, você pode aprender a desenvolver
+              suas próprias ideias, construir personagens, criar cenas e transformar tudo em vídeos.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 espaços para vídeos verticais reais (config.js -> showcaseVideos) -->
+        <div class="reel-grid reveal" id="reel-grid">
+          <article class="reel-item">
+            <button type="button" class="reel-card" data-video-index="0" aria-label="Reproduzir exemplo 01: Crie personagens com inteligência artificial.">
+              <img src="assets/reel-character.jpg" alt="Personagem estilizado em iluminação cinematográfica" loading="lazy" width="720" height="1280" />
+              <span class="reel-card__scrim" aria-hidden="true"></span>
+              <span class="reel-card__meta"><span>01</span><span>9:16</span></span>
+              <span class="play-trigger" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5z" /></svg>
+              </span>
+            </button>
+            <div class="reel-caption">
+              <span class="reel-caption__index">CENA 01</span>
+              <p class="reel-caption__text">Crie personagens com inteligência artificial.</p>
+            </div>
+          </article>
+
+          <article class="reel-item">
+            <button type="button" class="reel-card" data-video-index="1" aria-label="Reproduzir exemplo 02: Transforme ideias em histórias visuais.">
+              <img src="assets/reel-story.jpg" alt="Viajante atravessando ponte de pedra entre monólitos na neblina" loading="lazy" width="720" height="1280" />
+              <span class="reel-card__scrim" aria-hidden="true"></span>
+              <span class="reel-card__meta"><span>02</span><span>9:16</span></span>
+              <span class="play-trigger" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5z" /></svg>
+              </span>
+            </button>
+            <div class="reel-caption">
+              <span class="reel-caption__index">CENA 02</span>
+              <p class="reel-caption__text">Transforme ideias em histórias visuais.</p>
+            </div>
+          </article>
+
+          <article class="reel-item">
+            <button type="button" class="reel-card" data-video-index="2" aria-label="Reproduzir exemplo 03: Desenvolva cenas com aparência cinematográfica.">
+              <img src="assets/reel-scene.jpg" alt="Interior monumental de biblioteca circular sob luz azulada" loading="lazy" width="720" height="1280" />
+              <span class="reel-card__scrim" aria-hidden="true"></span>
+              <span class="reel-card__meta"><span>03</span><span>9:16</span></span>
+              <span class="play-trigger" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5z" /></svg>
+              </span>
+            </button>
+            <div class="reel-caption">
+              <span class="reel-caption__index">CENA 03</span>
+              <p class="reel-caption__text">Desenvolva cenas com aparência cinematográfica.</p>
+            </div>
+          </article>
+
+          <article class="reel-item">
+            <button type="button" class="reel-card" data-video-index="3" aria-label="Reproduzir exemplo 04: Crie vídeos com narração e movimento.">
+              <img src="assets/reel-motion.jpg" alt="Cena dinâmica em movimento sob chuva em praia vulcânica escura" loading="lazy" width="720" height="1280" />
+              <span class="reel-card__scrim" aria-hidden="true"></span>
+              <span class="reel-card__meta"><span>04</span><span>9:16</span></span>
+              <span class="play-trigger" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5z" /></svg>
+              </span>
+            </button>
+            <div class="reel-caption">
+              <span class="reel-caption__index">CENA 04</span>
+              <p class="reel-caption__text">Crie vídeos com narração e movimento.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. SEÇÃO — O QUE É O FÁBRICA DE CONTEÚDO IA?
+         ==================================================================== -->
+    <section class="section" id="metodo" aria-labelledby="metodo-title">
+      <div class="container">
+        <div class="editorial-spread reveal">
+          <div>
+            <div class="editorial-media">
+              <img
+                src="assets/studio-workflow.jpg"
+                alt="Mesa de edição minimalista em ambiente escuro exibindo cena cinematográfica"
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+            </div>
+            <div class="editorial-media__caption">
+              <span>Fluxo criativo estruturado</span>
+              <span>Da ideia ao vídeo final</span>
+            </div>
+          </div>
+
+          <div class="editorial-body">
+            <p class="eyebrow">O treinamento</p>
+            <h2 class="section-title" id="metodo-title">Conheça o Fábrica de Conteúdo IA</h2>
+            <p class="section-lead">
+              O Fábrica de Conteúdo IA é um treinamento prático que mostra como criar vídeos
+              utilizando inteligência artificial, desde a ideia inicial até a montagem do conteúdo final.
+            </p>
+            <p class="section-lead">
+              Você vai aprender um processo organizado para desenvolver histórias, criar personagens,
+              produzir imagens, transformar cenas em vídeos e preparar seu conteúdo para publicação.
+            </p>
+            <p class="section-lead">
+              A proposta é mostrar o caminho completo, de forma simples e didática, para que você
+              consiga desenvolver suas próprias criações.
+            </p>
+            <blockquote class="editorial-quote">
+              Você aprende o processo. Depois, pode usar sua criatividade para criar quantos projetos quiser.
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. SEÇÃO — O QUE VOCÊ VAI APRENDER (8 MÓDULOS)
+         ==================================================================== -->
+    <section class="section section--band" id="modulos" aria-labelledby="modulos-title">
+      <div class="container">
+        <div class="curriculum-header reveal">
+          <p class="eyebrow">Estrutura do conteúdo</p>
+          <h2 class="section-title" id="modulos-title">Dentro do treinamento, você vai aprender:</h2>
+        </div>
+
+        <div class="curriculum-list reveal">
+          <!-- Módulo 1 -->
+          <article class="module-row">
+            <div class="module-row__rail">
+              <span class="module-row__num">01</span>
+              <svg class="module-row__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18h6" />
+                <path d="M10 22h4" />
+                <path d="M12 2a7 7 0 0 0-4 12.7c.7.5 1 1.3 1 2.1V17h6v-.2c0-.8.3-1.6 1-2.1A7 7 0 0 0 12 2Z" />
+              </svg>
+            </div>
+            <div class="module-row__content">
+              <span class="module-row__label">Módulo 1</span>
+              <h3 class="module-row__title">IDEIAS E PLANEJAMENTO</h3>
+              <p class="module-row__desc">
+                Aprenda a desenvolver ideias para vídeos, escolher temas e estruturar histórias que despertem curiosidade.
+              </p>
+            </div>
+          </article>
+
+          <!-- Módulo 2 -->
+          <article class="module-row">
+            <div class="module-row__rail">
+              <span class="module-row__num">02</span>
+              <svg class="module-row__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+                <path d="M14 2v6h6" />
+                <line x1="8" y1="13" x2="16" y2="13" />
+                <line x1="8" y1="17" x2="13" y2="17" />
+              </svg>
+            </div>
+            <div class="module-row__content">
+              <span class="module-row__label">Módulo 2</span>
+              <h3 class="module-row__title">ROTEIROS COM INTELIGÊNCIA ARTIFICIAL</h3>
+              <p class="module-row__desc">
+                Aprenda a transformar ideias em roteiros, criar narrativas envolventes e organizar suas cenas.
+              </p>
+            </div>
+          </article>
+
+          <!-- Módulo 3 -->
+          <article class="module-row">
+            <div class="module-row__rail">
+              <span class="module-row__num">03</span>
+              <svg class="module-row__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M5 20a7 7 0 0 1 14 0" />
+              </svg>
+            </div>
+            <div class="module-row__content">
+              <span class="module-row__label">Módulo 3</span>
+              <h3 class="module-row__title">CRIAÇÃO DE PERSONAGENS</h3>
+              <p class="module-row__desc">
+                Aprenda a desenvolver personagens com inteligência artificial e trabalhar para manter uma identidade visual consistente nas diferentes cenas.
+              </p>
+            </div>
+          </article>
+
+          <!-- Módulo 4 -->
+          <article class="module-row">
+            <div class="module-row__rail">
+              <span class="module-row__num">04</span>
+              <svg class="module-row__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <circle cx="8.5" cy="9.5" r="1.5" />
+                <path d="m21 15-4.5-4.5L7 20" />
+              </svg>
+            </div>
+            <div class="module-row__content">
+              <span class="module-row__label">Módulo 4</span>
+              <h3 class="module-row__title">CRIAÇÃO DE IMAGENS CINEMATOGRÁFICAS</h3>
+              <p class="module-row__desc">
+                Aprenda a criar imagens detalhadas, cenários, expressões, enquadramentos e ambientes visuais para suas histórias.
+              </p>
+            </div>
+          </article>
+
+          <!-- Módulo 5 -->
+          <article class="module-row">
+            <div class="module-row__rail">
+              <span class="module-row__num">05</span>
+              <svg class="module-row__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="5" width="15" height="14" rx="2" />
+                <path d="m17 10 5-3v10l-5-3Z" />
+              </svg>
+            </div>
+            <div class="module-row__content">
+              <span class="module-row__label">Módulo 5</span>
+              <h3 class="module-row__title">TRANSFORMANDO IMAGENS EM VÍDEOS</h3>
+              <p class="module-row__desc">
+                Aprenda o processo de transformar imagens em cenas animadas utilizando ferramentas de inteligência artificial.
+              </p>
+            </div>
+          </article>
+
+          <!-- Módulo 6 -->
+          <article class="module-row">
+            <div class="module-row__rail">
+              <span class="module-row__num">06</span>
+              <svg class="module-row__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="3" width="6" height="11" rx="3" />
+                <path d="M5 10a7 7 0 0 0 14 0" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+                <line x1="8.5" y1="21" x2="15.5" y2="21" />
+              </svg>
+            </div>
+            <div class="module-row__content">
+              <span class="module-row__label">Módulo 6</span>
+              <h3 class="module-row__title">NARRAÇÃO E ÁUDIO</h3>
+              <p class="module-row__desc">
+                Aprenda a adicionar narrações, organizar o áudio e construir uma experiência mais envolvente para quem assiste.
+              </p>
+            </div>
+          </article>
+
+          <!-- Módulo 7 -->
+          <article class="module-row">
+            <div class="module-row__rail">
+              <span class="module-row__num">07</span>
+              <svg class="module-row__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" y1="7" x2="20" y2="7" />
+                <line x1="4" y1="12" x2="20" y2="12" />
+                <line x1="4" y1="17" x2="20" y2="17" />
+                <circle cx="9" cy="7" r="2" fill="var(--bg-band)" />
+                <circle cx="15" cy="12" r="2" fill="var(--bg-band)" />
+                <circle cx="10" cy="17" r="2" fill="var(--bg-band)" />
+              </svg>
+            </div>
+            <div class="module-row__content">
+              <span class="module-row__label">Módulo 7</span>
+              <h3 class="module-row__title">FINALIZAÇÃO DOS VÍDEOS</h3>
+              <p class="module-row__desc">
+                Aprenda a organizar as cenas, adicionar legendas, ajustar o ritmo e preparar o vídeo final.
+              </p>
+            </div>
+          </article>
+
+          <!-- Módulo 8 -->
+          <article class="module-row">
+            <div class="module-row__rail">
+              <span class="module-row__num">08</span>
+              <svg class="module-row__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2 11 13" />
+                <path d="M22 2 15 22l-4-9-9-4Z" />
+              </svg>
+            </div>
+            <div class="module-row__content">
+              <span class="module-row__label">Módulo 8</span>
+              <h3 class="module-row__title">PUBLICAÇÃO E CONTEÚDO</h3>
+              <p class="module-row__desc">
+                Aprenda a preparar seus vídeos para publicar em plataformas como TikTok, Instagram Reels e YouTube Shorts.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <p class="curriculum-note">
+          Observação: o treinamento apresenta o processo criativo e o fluxo de trabalho. Assinaturas,
+          licenças ou créditos de ferramentas externas de inteligência artificial não estão incluídos
+          no treinamento, salvo indicação expressa na oferta.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. SEÇÃO — PARA QUEM É ESSE TREINAMENTO?
+         ==================================================================== -->
+    <section class="section" aria-labelledby="publico-title">
+      <div class="container">
+        <div class="audience-layout reveal">
+          <div class="audience-aside">
+            <p class="eyebrow">Perfil de aluno</p>
+            <h2 class="section-title" id="publico-title">
+              O Fábrica de Conteúdo IA é para você que...
+            </h2>
+            <p class="audience-reassurance">
+              <strong>Não precisa ser especialista em tecnologia para começar.</strong>
+              O treinamento foi pensado para ensinar o processo de maneira didática.
+            </p>
+          </div>
+
+          <ul class="audience-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Tem vontade de criar vídeos usando inteligência artificial.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Gosta de histórias, personagens e animações.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Quer aprender a produzir conteúdo sem precisar aparecer.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Deseja desenvolver um perfil de conteúdo nas redes sociais.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Quer explorar a criatividade com ferramentas de IA.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Está começando e procura um caminho organizado para aprender.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. SEÇÃO — O RESULTADO QUE VOCÊ VAI BUSCAR
+         ==================================================================== -->
+    <section class="section section--band" aria-labelledby="resultado-title">
+      <div class="container">
+        <div class="outcome-grid reveal">
+          <div class="outcome-copy">
+            <p class="eyebrow">Processo criativo</p>
+            <h2 class="section-title" id="resultado-title">Saia da ideia e comece a criar.</h2>
+            <p class="section-lead">
+              Imagine conseguir pegar uma ideia que está na sua cabeça e transformá-la em uma história visual.
+            </p>
+            <p class="section-lead">
+              Criar um personagem, imaginar um cenário, desenvolver as cenas, adicionar movimento,
+              colocar uma narração e finalizar seu próprio vídeo.
+            </p>
+            <p class="section-lead">
+              É esse processo criativo que você vai aprender dentro do Fábrica de Conteúdo IA.
+            </p>
+            <div class="outcome-stages" aria-label="Etapas do processo">
+              <span>01 Ideia</span>
+              <span>02 Personagem</span>
+              <span>03 Cena</span>
+              <span>04 Movimento</span>
+              <span>05 Narração</span>
+            </div>
+          </div>
+
+          <div class="process-frame-wrap">
+            <div class="compare-stage" aria-label="Comparativo interativo entre estudo de enquadramento e cena finalizada">
+              <!-- Camada final -->
+              <div class="compare-layer">
+                <img src="assets/hero-poster.jpg" alt="Cena cinematográfica finalizada com luz e atmosfera" loading="lazy" width="1920" height="1080" />
+              </div>
+
+              <!-- Camada rascunho/estudo -->
+              <div class="compare-layer compare-layer--draft" id="compare-draft">
+                <img src="assets/hero-poster.jpg" alt="" loading="lazy" width="1920" height="1080" />
+              </div>
+
+              <span class="compare-tag compare-tag--left">Conceito / Estudo</span>
+              <span class="compare-tag compare-tag--right">Cena final</span>
+
+              <div class="compare-divider" id="compare-divider" aria-hidden="true"></div>
+              <div class="compare-handle" id="compare-handle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m9 18-6-6 6-6" />
+                  <path d="m15 6 6 6-6 6" />
+                </svg>
+              </div>
+
+              <input
+                type="range"
+                min="5"
+                max="95"
+                value="50"
+                class="compare-input"
+                id="compare-range"
+                aria-label="Arraste para comparar o conceito inicial com a cena final"
+              />
+            </div>
+
+            <div class="process-frame-footer">
+              <span>Arraste o divisor para comparar as etapas</span>
+              <button type="button" class="process-play-link" id="process-video-trigger">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.5v13l11-6.5L8 5.5z" />
+                </svg>
+                <span>Ver vídeo do processo</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. SEÇÃO — BÔNUS
+         ==================================================================== -->
+    <section class="section" id="bonus" aria-labelledby="bonus-title">
+      <div class="container">
+        <div class="bonus-header reveal">
+          <p class="eyebrow">Materiais complementares</p>
+          <h2 class="section-title" id="bonus-title">
+            E para facilitar ainda mais seu aprendizado...
+          </h2>
+        </div>
+
+        <div class="bonus-grid reveal">
+          <article class="bonus-col">
+            <span class="bonus-col__label">Bônus 1</span>
+            <h3 class="bonus-col__title">BIBLIOTECA DE PROMPTS</h3>
+            <p class="bonus-col__desc">
+              Uma coleção de prompts para ajudar na criação de ideias, personagens, cenários e imagens.
+            </p>
+          </article>
+
+          <article class="bonus-col">
+            <span class="bonus-col__label">Bônus 2</span>
+            <h3 class="bonus-col__title">MODELOS DE ROTEIROS</h3>
+            <p class="bonus-col__desc">
+              Exemplos de estruturas de histórias para ajudar você a desenvolver seus próprios vídeos.
+            </p>
+          </article>
+
+          <article class="bonus-col">
+            <span class="bonus-col__label">Bônus 3</span>
+            <h3 class="bonus-col__title">GUIA DE CONSISTÊNCIA DE PERSONAGENS</h3>
+            <p class="bonus-col__desc">
+              Orientações para trabalhar a aparência dos personagens ao longo das diferentes cenas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. SEÇÃO — OFERTA ESPECIAL
+         ==================================================================== -->
+    <section class="section section--band offer-section" id="oferta" aria-labelledby="oferta-title">
+      <div class="container">
+        <div class="offer-header reveal">
+          <p class="eyebrow">Acesso ao treinamento</p>
+          <h2 class="section-title" id="oferta-title">
+            Comece hoje a criar seus próprios vídeos com inteligência artificial!
+          </h2>
+          <p class="section-lead">
+            Você já viu o que é possível criar com inteligência artificial. Agora é a sua vez de
+            aprender o processo e começar a desenvolver suas próprias histórias, personagens e vídeos.
+          </p>
+        </div>
+
+        <div class="offer-panel reveal">
+          <div class="offer-panel__top">
+            <div>
+              <div class="offer-product-label">Treinamento completo</div>
+              <h3 class="offer-product-name">Fábrica de Conteúdo IA</h3>
+              <p class="offer-product-summary">
+                O caminho organizado da ideia inicial à finalização dos seus vídeos com inteligência artificial.
+              </p>
+            </div>
+
+            <div class="offer-price-box">
+              <div class="offer-price-label">Investimento</div>
+              <div class="offer-price" aria-label="R$ 37,90">
+                <span class="offer-price__currency" data-offer-currency>R$</span>
+                <span class="offer-price__value" data-offer-price>37,90</span>
+              </div>
+            </div>
+          </div>
+
+          <ul class="offer-includes" aria-label="Itens incluídos no treinamento">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>8 módulos práticos do planejamento à publicação</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Bônus 1 — Biblioteca de Prompts</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Bônus 2 — Modelos de Roteiros</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Bônus 3 — Guia de Consistência de Personagens</span>
+            </li>
+          </ul>
+
+          <div class="offer-actions">
+            <a
+              class="btn-primary btn-primary--wide"
+              href="[INSERIR LINK DO CHECKOUT]"
+              data-checkout-link
+            >
+              <span>Quero entrar no Fábrica de Conteúdo IA</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+
+            <div class="offer-meta">
+              <span data-offer-payment>Pagamento conforme as opções disponibilizadas pelo checkout.</span>
+              <span data-offer-access>Acesso conforme a modalidade e o prazo informados no checkout.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         9. SEÇÃO — PERGUNTAS FREQUENTES
+         ==================================================================== -->
+    <section class="section" id="duvidas" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq-layout reveal">
+          <div>
+            <p class="eyebrow">Perguntas frequentes</p>
+            <h2 class="section-title" id="faq-title">Tire suas dúvidas antes de começar.</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-a1" id="faq-q1">
+                <span>Preciso ter experiência com inteligência artificial?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-a1" role="region" aria-labelledby="faq-q1">
+                <div class="faq-panel__inner">
+                  <p>
+                    Não. O treinamento foi pensado para apresentar o processo de criação de vídeos com IA de maneira didática, inclusive para quem está começando.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+                <span>Preciso aparecer nos vídeos?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-a2" role="region" aria-labelledby="faq-q2">
+                <div class="faq-panel__inner">
+                  <p>
+                    Não. Você pode criar histórias, personagens e conteúdos visuais sem precisar mostrar o próprio rosto.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+                <span>Preciso saber editar vídeos?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-a3" role="region" aria-labelledby="faq-q3">
+                <div class="faq-panel__inner">
+                  <p>
+                    Não é necessário ser um editor profissional. Você vai aprender o processo de organização e finalização dos vídeos.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+                <span>Posso criar vídeos para TikTok e Instagram?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-a4" role="region" aria-labelledby="faq-q4">
+                <div class="faq-panel__inner">
+                  <p>
+                    Sim. O treinamento aborda a preparação dos conteúdos para plataformas de vídeos curtos.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+                <span>Preciso pagar por ferramentas externas?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-a5" role="region" aria-labelledby="faq-q5">
+                <div class="faq-panel__inner">
+                  <p>
+                    Algumas ferramentas de inteligência artificial podem ter planos gratuitos, limites de uso ou funcionalidades pagas. Eventuais custos externos não estão incluídos no treinamento, salvo indicação expressa na oferta.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+                <span>Como recebo acesso ao treinamento?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-a6" role="region" aria-labelledby="faq-q6">
+                <div class="faq-panel__inner">
+                  <p>
+                    Após a confirmação da compra, as instruções de acesso serão enviadas conforme a configuração da plataforma de pagamento.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
+                <span>O treinamento garante que meus vídeos vão viralizar?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-a7" role="region" aria-labelledby="faq-q7">
+                <div class="faq-panel__inner">
+                  <p>
+                    Não. O treinamento ensina um processo de criação. O desempenho dos vídeos depende de diversos fatores, incluindo conteúdo, público, consistência e distribuição.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         10. ÚLTIMA CHAMADA PARA COMPRA
+         ==================================================================== -->
+    <section class="final-cta" aria-labelledby="final-cta-title">
+      <img
+        class="final-cta__backdrop"
+        src="assets/hero-poster.jpg"
+        alt=""
+        loading="lazy"
+        aria-hidden="true"
+      />
+      <div class="final-cta__scrim" aria-hidden="true"></div>
+
+      <div class="container final-cta__content reveal">
+        <p class="eyebrow">Próximo passo</p>
+        <h2 class="final-cta__title" id="final-cta-title">
+          Você pode continuar apenas assistindo a vídeos incríveis... ou começar a aprender a criar os seus.
+        </h2>
+        <div class="final-cta__copy">
+          <p>A inteligência artificial abriu novas possibilidades para quem gosta de criar.</p>
+          <p>
+            Se você chegou até aqui porque gostou dos vídeos que viu, talvez seja a hora de descobrir
+            como eles são feitos.
+          </p>
+          <p>Entre para o Fábrica de Conteúdo IA e comece a desenvolver suas próprias criações.</p>
+        </div>
+        <a
+          class="btn-primary"
+          href="[INSERIR LINK DO CHECKOUT]"
+          data-checkout-link
+        >
+          <span>Sim! Quero aprender a criar vídeos com IA</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       11. RODAPÉ
+       ====================================================================== -->
+  <footer class="site-footer" id="contato">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#topo" aria-label="Voltar ao topo">
+            <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="2.5" y="4.5" width="19" height="15" rx="2" stroke="currentColor" stroke-width="1.5" />
+              <path d="M9.75 9.25L15 12L9.75 14.75V9.25Z" fill="#7467ff" />
+              <line x1="6.5" y1="4.5" x2="6.5" y2="19.5" stroke="currentColor" stroke-opacity="0.28" stroke-width="1" />
+            </svg>
+            <span class="brand-name">Fábrica de Conteúdo IA</span>
+          </a>
+          <p>
+            Treinamento digital prático focado no processo de criação de vídeos cinematográficos com
+            inteligência artificial, da ideia à finalização.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Suporte</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:[INSERIR E-MAIL]" data-support-email>[INSERIR E-MAIL]</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Informações legais</h3>
+          <ul class="footer-links">
+            <li><button type="button" data-policy="privacy">Política de Privacidade</button></li>
+            <li><button type="button" data-policy="terms">Termos de Uso</button></li>
+            <li><button type="button" data-policy="refund">Política de Reembolso</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="current-year">2026</span> Fábrica de Conteúdo IA. Todos os direitos reservados.</span>
+        <span>
+          Aviso: ferramentas externas de inteligência artificial podem possuir planos, limites e custos próprios não incluídos no treinamento.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       MODAL DE VÍDEO
+       ====================================================================== -->
+  <div class="modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" id="video-modal-dialog">
+      <div class="modal__header">
+        <h3 class="modal__title" id="video-modal-title">Vídeo demonstrativo</h3>
+        <button type="button" class="modal__close" data-close-modal aria-label="Fechar vídeo">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="video-modal-mount"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL DE POLÍTICAS / CONFIGURAÇÃO
+       ====================================================================== -->
+  <div class="modal" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--narrow">
+      <div class="modal__header">
+        <h3 class="modal__title" id="info-modal-title">Informações</h3>
+        <button type="button" class="modal__close" data-close-modal aria-label="Fechar janela">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body" id="info-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
